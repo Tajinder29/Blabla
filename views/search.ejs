@@ -5,41 +5,34 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Search</title>
     <link rel="stylesheet" href="/css/navbar.css">
+    <link rel="stylesheet" href="/css/search.css">
 </head>
 <body>
   <%- include('partials/navbar') %> 
-    <!-- <h1 style="color:purple;text-align:center;margin-top:150px;font-size: 70px;">All Available Rides</h1>
-     <button style="background-color:purple;margin-left: 600px;color:white;padding: 20px 30px 20px 30px;border-radius: 10px; font-size: 25px;">Find a ride</button> -->
-  
-    <!-- <div id="ridesContainer" style="text-align: center; height: auto; width: 900px; margin: 20px auto; padding: 20px; border-radius: 10px;">
-        
-    </div> --> 
-    <!-- //pass rides data to JS -->
 
+    <form action="/rides/search" method="post" id="searchForm" style="text-align:center; margin-top: 130px;">
+        <div class="search-container">
+    <h1>Find Your Ride</h1>
+      <div class="input-group">
+        <label for="from">From:</label>
+        <input type="text" id="from" name="from" placeholder="Enter departure location" required>
+      </div>
 
-    <!-- <script>
-        const ridesData = JSON.parse(`<%- JSON.stringify(rides || []) %>`);
-    </script> -->
+      <div class="input-group">
+        <label for="to">To:</label>
+        <input type="text" id="to" name="to" placeholder="Enter destination" required>
+      </div>
 
-    <form action="/rides/search" method="post" id="searchForm" style="text-align:center; margin-top: 300px;">
-        <label>From:</label>
-        <input type="text" name="from" id="from" required>
-        <br><br>
-        
-        <label>To:</label>
-        <input type="text" name="to" id="to" required>
-        <br><br>
-        
-        <label>Date:</label>
-        <input type="date" name="date"  id="date" required>
-        <br><br>
+      <div class="input-group">
+        <label for="date">Date:</label>
+        <input type="date" id="date" name="date" required>
+      </div>
 
-        <button type="submit" style="background-color:purple;color:white;padding:10px 20px;border:none;border-radius:5px;cursor:pointer;">
-            Search
-        </button>
+      <button type="submit">Search</button>
+    
     </form>
 
-    <div id="ridesContainer" style="text-align:center; margin:30px auto; width:900px;">
+    <div id="ridesContainer">
     </div>
 
 

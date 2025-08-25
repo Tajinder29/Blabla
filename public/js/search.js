@@ -5,18 +5,7 @@ document.addEventListener("DOMContentLoaded",function(){
     const ridesData=window.ridesData||[];
     
     renderRides(ridesData);
-    // searchForm.addEventListener("submit",function(e){
-    //     // e.preventDefault();
-    //     // const fromValue=document.getElementById("from").value.trim();
-    //     // const toValue=document.getElementById("to").value.trim();
-    //     // const dateValue=document.getElementById("date").value;
-    //     // const filteredRides=ridesData.filter(r=>{
-    //     //     return (r.departure.includes(fromValue)&& r.destination.includes(toValue) && r.date===dateValue);
-    //     // })
-    //     renderRides(filteredRides);
-    // })
     function renderRides(ridesData){
-        // const ridesData=window.ridesData||[];
        ridesContainer.innerHTML="";
     if (!ridesData || ridesData.length === 0) {
         ridesContainer.innerHTML = `<p style="color:red; font-size:20px;">No published rides</p>`;
@@ -28,7 +17,7 @@ document.addEventListener("DOMContentLoaded",function(){
         // rideCard.style.border="1px solid #ccc";
         rideCard.style.borderRadius="10px";
         rideCard.style.padding="10px";
-        rideCard.style.marginBottom="10px";
+        rideCard.style.marginBottom="10px";  
         rideCard.style.backgroundColor="rgba(128, 0, 128, 0.08)";
         rideCard.innerHTML=`
             <h3>${r.departure} -> ${r.destination}</h3> 

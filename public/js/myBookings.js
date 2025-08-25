@@ -1,4 +1,4 @@
-document.addEventListener("DOMContentLoaded", async function() {
+document.addEventListener("DOMContentLoaded", async function(){
     const container=document.getElementById("bookingsContainer");
     try{
         const res=await fetch("/bookings/api/my",{
@@ -18,7 +18,7 @@ document.addEventListener("DOMContentLoaded", async function() {
         const ride=b.ride;
         const div=document.createElement("div");
         div.classList.add("booking-div");
-        div.innerHTML=`<h3>${ride.departure} → ${ride.destination}</h3>
+        div.innerHTML=`<h3>${ride.departure} -> ${ride.destination}</h3>
         <p>Date: ${ride.date} | Time: ${ride.time}</p>
         <p>Seats booked: ${b.seatsBooked} | Status: ${b.status}</p>
         ${
