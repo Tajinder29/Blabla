@@ -1,0 +1,42 @@
+.navbar {
+    position:fixed;
+    top: 0;
+    width:100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    background: white;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+nav{
+    margin-right: 70px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+nav a ,div{
+    text-decoration: none;
+    color: #0071ce;
+    font-weight: 600;
+    font-size: 30px;
+    margin-left:30px;
+}
+.user-profile img {
+    height: 40px;
+    border-radius: 50%;
+    position:relative;
+     left:20px;
+    cursor: pointer;
+   
+}
+
+
+
+
+
+
+
+
+
+

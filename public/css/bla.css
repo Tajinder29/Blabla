@@ -1,0 +1,93 @@
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    background: #fff;
+    color: #333;
+}
+/* .navbar {
+    position:fixed;
+    top: 0;
+    width:100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    background: white;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+nav {
+    margin-right: 70px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+nav a ,div{
+    text-decoration: none;
+    color: #0071ce;
+    font-weight: 600;
+    font-size: 30px;
+    margin-left:40px;
+}
+.user-profile img {
+    height: 40px;
+    border-radius: 50%;
+    position:relative;
+     left:60px;
+    cursor: pointer;
+   
+}
+/* #logo{
+    width:400px;
+    height:192px;
+} */
+/* #img-div {
+    background-color: aliceblue;
+} */ 
+.hero{
+    text-align: center;
+    background-image: url('https://cdn.blablacar.com/k/a/images/carpool_only_large-138d9f97c3f7113d.svg');
+    background-size: cover;
+    height: 400px; 
+    padding: 200px 20px;
+}
+.hero h1 {
+    /* font-size: 6rem; */
+   
+   
+    font-weight: 700;
+    margin-bottom: 20px;
+    font-size: 80px;
+    color:white;
+}
+.search-bar{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap:10px;
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    max-width:1000px;
+    margin-top:150px;
+    margin-left: 150px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.search-bar input , .search-bar select {
+    padding: 20px 15px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    font-size: 16px;
+}
+.search-bar button {
+    padding: 20px 50px;
+    background: #0071ce;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+
+
+

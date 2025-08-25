@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>My Bookings</title>
+  <link rel="stylesheet" href="/css/navbar.css" />
+  <style>
+    .booking-div {
+        background-color: rgba(128, 0, 128, 0.096);
+        padding: 15px;
+        margin: 20px auto;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+        width: 70%;
+        font-family: Arial, sans-serif;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    /* style="width: 80%; margin: 20px auto; text-align: center;background-color: rgba(128, 0, 128, 0.055);" */
+  </style>
+</head>
+<body>
+  
+  <%- include('partials/navbar') %>
+  
+  <h1 style="color:purple;text-align:center;margin-top:150px;font-size: 70px;">My Bookings</h1>
+  <div id="bookingsContainer"></div>
+
+  <script src="/js/myBookings.js"></script>
+  <script src="/js/navbar.js"></script>
+</body>
+</html>

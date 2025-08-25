@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup</title>
+    <link rel="stylesheet" href="/css/signup.css">
+</head>
+<body>
+    <div id="signup">
+    <h2>Sign up</h2>
+    <form id="signup-form" onsubmit="signup(event)">
+        Username:<input type="text" name="username" id="username" placeholder="Username" required/><br><br>
+        Email:<input type="email" name="email" id="emailSign"placeholder="Email" required/><br><br>
+        Password:<input type="password" name="password" id="passwordSign" placeholder="Password"required/><br><br>
+        <label for="role">Select Role:</label>
+    <select name="role" id="role"  required>
+      <option value="Driver">Driver</option>
+      <option value="Passenger">Passenger</option>
+    </select><br>
+        <button type="submit">Sign Up</button>
+    </form>
+    <p class="login-link">Already have an account? <a href="/login">Login</a></p>
+  </div>
+  <script src="/js/signup.js"></script>
+</body>
+</html>

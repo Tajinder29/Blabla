@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1755452180648,
+    "username": "Bani",
+    "email": "bani@gmail.com",
+    "password": "$2b$10$k8SYXUcfhDqYqbIm.Bf/UOBoMDiKlKZWSFNlvCQHlsCTNYLretvtO",
+    "role": "Driver"
+  },
+  {
+    "id": 1755452958583,
+    "username": "Priya ",
+    "email": "nikitaThakur@gmail.com",
+    "password": "$2b$10$C0ALzQ2qEW82tfvvF.N6QuYSNG8Hzg.U6sKR.kuayHnPtSC5SU/B6",
+    "role": "Driver"
+  },
+  {
+    "id": 1755869320332,
+    "username": "Tajinder",
+    "email": "tajinder@gmail.com",
+    "password": "$2b$10$yz/MdQn2JaCdb79/B/rblOa//wEnxnvXY9jWe/MAd3f6kSK6iIiWq",
+    "role": "Driver"
+  }
+]

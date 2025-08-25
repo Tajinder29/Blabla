@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile - RideShare</title>
+  <link rel="stylesheet" href="/css/navbar.css">
+  <link rel="stylesheet" href="/css/profile.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="body">
+ <%- include('partials/navbar') %> 
+
+  <div class="profile-card">
+    <div class="profile-header">
+      <div id="profileCircle" class="profile-circle"></div>
+      <div>
+        <h1 id="profileName" class="profile-name"></h2>
+        <p id="profileEmail" class="profile-email"></p>
+      </div>
+    </div> 
+
+    <!-- Cards -->
+    <div class="card-grid">
+      <div  class="card">
+        <div class="card-title" id="bookingDiv">
+          <span>🎟️</span>
+          <h4>My Bookings</h4>
+        </div>
+        <p>View and manage your ride bookings</p>
+      </div>
+
+      <div class="card">
+        <div id="myRidesCard" class="card-title">
+          <span>🚘</span>
+          <h4>My Rides</h4>
+        </div>
+        <p>View and manage your offered rides</p>
+      </div>
+
+      <div id="logoutBtn" class="card logout-card">
+        <div class="card-title">
+          <span>↩️</span>
+          <h4>Logout</h4>
+        </div>
+        <p>Sign out of your account</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="myRidesSection" style="display: none;margin-top: 50px;">
+    <!-- <h3 style="text-align: center;">My Rides</h3>
+    <% if (rides && rides.length > 0) { %>
+  <% rides.forEach(r => { %>
+    <div class="ride-card" >
+      <h4><%= r.departure %> -> <%= r.destination %></h4>
+      <span>Date: <%= r.date %></span> at <span>Time: <%= r.time %></span>
+
+      <p>Seats: <%= r.seats %>, Price: <%= r.price %></p>
+    </div>
+  <% }) %>   
+<% } else { %>
+  <p>No published rides</p>
+<% } %> -->
+
+  </div>
+
+
+  <!-- Edit Ride Modal -->
+<div class="modal fade" id="editRideModal" tabindex="-1" >
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <form id="editRideForm">
+        <div class="modal-header">
+          <h5 class="modal-title">Edit Ride</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <div class="mb-3"><label>Departure</label><input type="text" id="editDeparture" class="form-control" required></div>
+          <div class="mb-3"><label>Destination</label><input type="text" id="editDestination" class="form-control" required></div>
+          <div class="mb-3"><label>Date</label><input type="date" id="editDate" class="form-control" required></div>
+          <div class="mb-3"><label>Time</label><input type="time" id="editTime" class="form-control" required></div>
+          <div class="mb-3"><label>Seats</label><input type="number" id="editSeats" class="form-control" required></div>
+          <div class="mb-3"><label>Price</label><input type="number" id="editPrice" class="form-control" required></div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="submit" class="btn btn-primary">Update Ride</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+
+  <script src="/js/profile.js"></script>
+  <script src="/js/navbar.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+ 

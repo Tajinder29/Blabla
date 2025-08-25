@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bla Bla</title>
+    <link rel="stylesheet" href="/css/bla.css">
+    <link rel="stylesheet" href="/css/navbar.css">
+</head>
+<body>
+<%- include('partials/navbar') %>
+    <section class="hero">
+        <h1>Your pick of rides at low prices</h1>
+        <form class="search-bar">
+            <input type="text" placeholder="Leaving from">
+            <input type="text" placeholder="Going to">
+        <input type="date" value=""  >
+            <select>
+                <option>1 passenger</option>
+                <option>2 passengers</option>
+                <option>3 passengers</option>
+            </select>
+            <button type="submit">Search</button>
+        </form>
+    </section>
+    <script src="/js/bla.js"></script>
+    <script src="/js/navbar.js"></script>
+</body>
+</html>

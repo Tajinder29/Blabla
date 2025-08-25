@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1755947058811,
+    "driverId": 1755869320332,
+    "driverName": "Tajinder",
+    "departure": "punjab",
+    "destination": "Chandigarh",
+    "date": "2025-08-22",
+    "time": "19:34",
+    "seats": "2",
+    "price": "410"
+  },
+  {
+    "id": 1755947102616,
+    "driverId": 1755869320332,
+    "driverName": "Tajinder",
+    "departure": "haryana ",
+    "destination": "panipat",
+    "date": "2025-08-15",
+    "time": "20:34",
+    "seats": "3",
+    "price": "130"
+  },
+  {
+    "id": 1755948477997,
+    "driverId": 1755869320332,
+    "driverName": "Tajinder",
+    "departure": "delhi ",
+    "destination": "kjhrku",
+    "date": "2025-08-30",
+    "time": "20:57",
+    "seats": "4",
+    "price": "400"
+  }
+]
